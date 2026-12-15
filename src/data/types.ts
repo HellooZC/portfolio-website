@@ -29,7 +29,7 @@ export type Project = {
   /** shots shown on the card and at the top of the case study; empty means a coded illustration */
   cover: Shot[]
   /** which coded illustration stands in when there are no shots */
-  illustration?: 'chat' | 'gantt'
+  illustration?: 'chat'
   gallery: { shot: Shot; caption: string }[]
   built: string[]
   story?: Story

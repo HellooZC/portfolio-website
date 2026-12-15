@@ -1,7 +1,6 @@
 import type { Project } from '../data/types'
 import { ChatIllustration } from './ChatIllustration'
 import { BrowserFrame, PhoneFrame } from './Frames'
-import { GanttIllustration } from './GanttIllustration'
 
 type Props = { project: Project; eager?: boolean; size?: 'card' | 'hero' }
 
@@ -10,16 +9,6 @@ export function ProjectVisual({ project, eager, size = 'card' }: Props) {
   const desktop = project.cover.find((s) => s.kind === 'desktop')
   const phones = project.cover.filter((s) => s.kind === 'mobile')
   const phoneWidth = size === 'hero' ? 'w-[clamp(120px,22%,220px)]' : 'w-[24%]'
-
-  if (!desktop && phones.length === 0 && project.illustration === 'gantt') {
-    return (
-      <div className="pb-[6%]">
-        <BrowserFrame>
-          <GanttIllustration />
-        </BrowserFrame>
-      </div>
-    )
-  }
 
   if (desktop) {
     return (
