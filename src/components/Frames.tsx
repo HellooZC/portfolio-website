@@ -18,8 +18,8 @@ function ShotImg({ shot, eager }: ImgProps) {
   )
 }
 
-/** A browser window around a 16:10 desktop capture. */
-export function BrowserFrame({ shot, eager }: ImgProps) {
+/** A browser window around a 16:10 desktop capture, or around any children (a coded illustration). */
+export function BrowserFrame({ shot, eager, children }: Partial<ImgProps> & { children?: ReactNode }) {
   return (
     <figure className="overflow-hidden rounded-lg border border-hair bg-surface shadow-[0_20px_50px_-20px_rgb(0_0_0/0.55)]">
       <div className="flex h-6 items-center gap-1.5 border-b border-hair px-3" aria-hidden="true">
@@ -27,9 +27,7 @@ export function BrowserFrame({ shot, eager }: ImgProps) {
         <span className="size-2 rounded-full bg-muted/40" />
         <span className="size-2 rounded-full bg-muted/40" />
       </div>
-      <div className="aspect-[16/10]">
-        <ShotImg shot={shot} eager={eager} />
-      </div>
+      <div className="aspect-[16/10]">{shot ? <ShotImg shot={shot} eager={eager} /> : children}</div>
     </figure>
   )
 }

@@ -14,10 +14,10 @@ export const profile = {
   lede: 'Frontend developer working mostly in React and TypeScript. I turn Figma designs into interfaces that hold up on real devices: older phones, weak connections and many languages.',
 
   summary:
-    'Frontend developer with 2+ years of experience building web and mobile interfaces, mostly in React and TypeScript. At Core System Technologies, I own the Safety and Audit modules of a multi-module aviation training & compliance platform. Alongside that, I build the frontend of a real-time messaging app, a trading platform and a Web3 marketplace with a small product team, turning Figma designs into interfaces that hold up on older phones, weak connections and in many languages.',
+    'Frontend developer with 2+ years of experience building web and mobile interfaces, mostly in React and TypeScript. At Core System Technologies, I own the Safety and Audit modules of an aviation training & compliance platform used by four aviation companies, and work on its training and staff portal modules. Alongside that, I build the frontend of a real-time messaging app, a trading platform and a Web3 marketplace with a small product team, turning Figma designs into interfaces that hold up on older phones, weak connections and in many languages.',
 
   about: [
-    'At Core System Technologies, I work on an aviation training & compliance platform. I own the Safety and Audit modules, from the checklists people fill in to dashboards and audit schedules.',
+    'At Core System Technologies, I work on an aviation training & compliance platform used by four aviation companies. I own the Safety and Audit modules, from safety reports and risk ratings to audit schedules and corrective actions, and work on the training and staff portal modules.',
     'Alongside that, I work with a small product team on a real-time messaging app, a trading platform and a Web3 marketplace, mostly with React and TypeScript.',
     'I hold a Bachelor of Computer Science (Software Engineering) from Swinburne University of Technology, where I also captained the volleyball team for three years.',
   ],
@@ -25,14 +25,15 @@ export const profile = {
   stats: [
     { value: '2+ yrs', label: 'Professional experience' },
     { value: '2', label: 'Modules owned (Safety, Audit)' },
+    { value: '4', label: 'Aviation companies on one platform' },
     { value: '11', label: 'Languages in one trading UI' },
-    { value: '3', label: 'Platforms from one codebase (iOS, Android, web)' },
   ],
 
-  typed: ['messaging apps.', 'trading UIs.', 'audit dashboards.', 'React interfaces.'],
+  typed: ['aviation safety systems.', 'messaging apps.', 'audit workflows.', 'trading UIs.'],
 
   expertise: [
     'Building UI from Figma designs, to the pixel',
+    'Multi-step workflows, approvals and role-based screens',
     'Responsive layouts for desktop, tablet and mobile',
     'Older browsers and in-app WebViews',
     'Real-time UI: calls, screen sharing, live data',
@@ -100,15 +101,42 @@ export const profile = {
       org: 'Core System Technologies Sdn Bhd',
       period: 'Aug 2025 – Present',
       summary:
-        'Own the Safety and Audit modules of an aviation training & compliance platform, and built pages for a new internal admin platform in React and TypeScript.',
-      bullets: [
-        'Own the Safety and Audit modules of a multi-module aviation training & compliance platform used by several aviation clients.',
-        'Built most of the Audit module: audit planning with a Gantt view, checklists, findings, dashboards and printable reports.',
-        'Main contributor to the Safety module: incident reports, hazard register, risk assessments, corrective actions and closure review.',
-        'Built role management, activity log and dashboard pages for a new internal admin platform with React 18, TypeScript, Inertia.js v2 and shadcn/ui, in a 3-person team.',
-        'Created the style guide and clickable prototype for a redesign of the learning management system.',
+        'Own the Safety and Audit modules of an aviation training & compliance platform used by four aviation companies, and work on its training and staff portal modules.',
+      bullets: [],
+      groups: [
+        {
+          title: 'Safety module',
+          stack: 'Laravel Blade, Tailwind CSS, Alpine.js, jQuery',
+          bullets: [
+            'Sole developer on the module since Sep 2025: the report workflow from first report to closure review, a hazard register, tasks, due-date extensions and summary reports.',
+            'Rebuilt it as v2: a 59-page clickable prototype first, then about 120 views and 20 shared components.',
+            'Fixed wrong risk colours by replacing a formula copied across nine screens with one ICAO risk matrix shared by server and browser, with WCAG AA contrast.',
+            'Built report chat with @mentions that works by keyboard and with a screen reader.',
+          ],
+        },
+        {
+          title: 'Audit module',
+          stack: 'Laravel Blade, Bootstrap, jQuery, dhtmlxGantt',
+          bullets: [
+            'Built almost all of it: annual audit planning and approval, a one-year Gantt schedule, a drag-to-reorder checklist builder, findings, corrective actions and a dashboard.',
+            'Took it from a clickable prototype on sample data to a live, API-connected workflow, with screens that change by role and status for 10 roles.',
+          ],
+        },
+        {
+          title: 'Training & staff portal',
+          stack: 'Laravel Blade, Bootstrap, jQuery',
+          bullets: [
+            'Fixed an e-learning course that looped on one page at its root cause: double-submitted uploads and navigation by a stale position number.',
+            'Built certificates, reports and role-based access for training, and sign-off steps for competency assessments.',
+            'Created the style guide and clickable prototype for a redesign of the learning management system.',
+          ],
+        },
+        {
+          title: 'Internal admin platform',
+          stack: 'React 18, TypeScript, Inertia.js v2, shadcn/ui',
+          bullets: ['Built role management, activity log and dashboard pages in a 3-person team.'],
+        },
       ],
-      groups: [],
     },
     {
       role: 'Programmer',

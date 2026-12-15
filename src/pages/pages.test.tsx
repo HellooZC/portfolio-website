@@ -12,7 +12,7 @@ describe('pages', () => {
     const work = screen.getByRole('heading', { name: 'Selected work' }).closest('section')
     expect(work).not.toBeNull()
     for (const p of projects) {
-      expect(within(work as HTMLElement).getByRole('link', { name: new RegExp(p.title) })).toHaveProperty(
+      expect(within(work as HTMLElement).getByRole('link', { name: new RegExp(p.title.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')) })).toHaveProperty(
         'href',
         expect.stringContaining(`/work/${p.slug}`),
       )

@@ -80,8 +80,8 @@ export function Resume() {
                       <span className="text-[12px] text-[#5c6570]">{job.period}</span>
                     </div>
                     {job.groups.map((g) => (
-                      <div key={g.title} className="mt-1.5 break-inside-avoid">
-                        <p className="text-[12.5px] font-semibold text-[#965616]">
+                      <div key={g.title} className="mt-1.5">
+                        <p className="break-after-avoid text-[12.5px] font-semibold text-[#965616]">
                           {g.title} · <span className="font-normal">{g.stack}</span>
                         </p>
                         <Bullets items={g.bullets} />
@@ -143,7 +143,7 @@ function Bullets({ items }: { items: string[] }) {
   return (
     <ul className="mt-1 list-disc space-y-0.5 pl-4.5 marker:text-[#965616]">
       {items.map((b) => (
-        <li key={b}>{b}</li>
+        <li key={b} className="break-inside-avoid">{b}</li>
       ))}
     </ul>
   )
