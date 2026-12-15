@@ -29,8 +29,9 @@ const shots = {
   auditListing: desktop('audit-audit.webp', 'Audit listing with auditors, audit class, area, dates, risk and status for each audit'),
   auditFindings: desktop('audit-finding.webp', 'Finding register with counts by stage and each finding’s auditor, auditee, root cause, hazard, priority and status'),
   auditChecklist: desktop('audit-checklist.webp', 'Audit checklist templates with Active and Inactive tabs, audit type, area, review requirement and status'),
-  safetyRegister: desktop('safety-register.webp', 'Hazard and risk register from the safety module prototype, with risk ratings shown as coloured badges'),
-  safetyInvestigation: desktop('safety-investigation.webp', 'Investigation stage of a safety report, with a review decision form beside the investigation details'),
+  safetyDashboard: desktop('safety-dashboard.webp', 'Safety dashboard: open, high-risk, monitoring and overdue counts, reports by stage and a current-risk chart'),
+  safetyClosure: desktop('safety-closure.webp', 'Closure review register with each report’s final risk rating as a coloured badge and its review status'),
+  safetySummary: desktop('safety-summary.webp', 'Summary page listing the management reports for safety reports, activities and the hazard register'),
   tacticsDesktop: desktop('tactics-desktop.webp', 'Volleyball tactics board on desktop: rotation picker, court with player positions and line-up'),
   tacticsMobile: mobile('tactics-mobile.webp', 'Volleyball tactics board on a phone: score buttons, court and rotation picker'),
 }
@@ -47,11 +48,15 @@ export const projects: Project[] = [
     team: 'Sole developer on the module; the API is built by another team',
     platforms: 'Desktop web',
     stack: ['Laravel 12 Blade', 'Tailwind CSS', 'Alpine.js', 'jQuery', 'Tabler', 'Vite'],
-    cover: [shots.safetyRegister],
+    cover: [shots.safetyDashboard],
     gallery: [
       {
-        shot: shots.safetyInvestigation,
-        caption: 'The investigation stage of a report: a review decision on the left, the investigation details on the right.',
+        shot: shots.safetyClosure,
+        caption: 'The closure review register: every report’s final risk, coloured from the one shared risk matrix.',
+      },
+      {
+        shot: shots.safetySummary,
+        caption: 'Summary reports for safety reports, activities and the hazard register, each with CSV export and a print layout.',
       },
     ],
     built: [
@@ -60,7 +65,7 @@ export const projects: Project[] = [
       'Report tabs for the timeline, people involved, attachments, linked reports and risk. Each tab is its own page, so links and the back button work.',
       '“My tasks”, due dates and extension requests, screens by role, dashboard figures and summary reports with CSV export and a print layout.',
       'Report chat with @mentions, built to the ARIA combobox pattern so it works by keyboard and with a screen reader.',
-      'The v2 rebuild: a 59-page clickable prototype first (pictured, with sample data), then about 120 views and 20 shared components.',
+      'The v2 rebuild: a 59-page clickable prototype first, then about 120 views and 20 shared components.',
     ],
     story: {
       title: 'One source of truth for risk',
