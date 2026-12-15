@@ -74,6 +74,7 @@ export const profile = {
             'Built chat, group and call screens from Figma for iOS, Android and web from one codebase, in a team of three.',
             'Built 1:1 and group call UI, including screen sharing with pinch-to-zoom and floating call windows, with native work in Swift and Kotlin.',
             'Measured screen sharing on throttled connections and tuned it from 1–6 to 13–15 frames a second on a 1 Mbps uplink. Added 100+ test files.',
+            'Set up the iOS app in the Apple Developer account: app IDs and capabilities, a ReplayKit extension for sharing the whole screen, push notifications and TestFlight builds.',
           ],
         },
         {

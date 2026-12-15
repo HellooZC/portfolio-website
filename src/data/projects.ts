@@ -155,6 +155,7 @@ export const projects: Project[] = [
       'Screen sharing in calls: a small window first, a full view on demand, and pinch-to-zoom.',
       'A desktop web layout with its own dialogs for new calls, joining meetings and adding friends.',
       'Native pieces in Swift and Kotlin where the web layer couldn’t reach, such as the authenticator-code sign-in and clearing the app cache.',
+      'The iOS setup in the Apple Developer account: app IDs with push, App Groups and associated domains, a ReplayKit broadcast extension so a call can share the whole iPhone screen, notifications that say which signed-in account they are for, and TestFlight builds for testers.',
       '100+ test files for UI logic, and fixes from daily QA rounds.',
     ],
     story: {
