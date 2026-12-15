@@ -26,10 +26,8 @@ export type Project = {
   team: string
   platforms: string
   stack: string[]
-  /** shots shown on the card and at the top of the case study; empty means a coded illustration */
+  /** shots shown on the card and at the top of the case study */
   cover: Shot[]
-  /** which coded illustration stands in when there are no shots */
-  illustration?: 'chat'
   gallery: { shot: Shot; caption: string }[]
   built: string[]
   story?: Story

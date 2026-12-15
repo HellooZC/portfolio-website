@@ -32,6 +32,10 @@ const shots = {
   safetyDashboard: desktop('safety-dashboard.webp', 'Safety dashboard: open, high-risk, monitoring and overdue counts, reports by stage and a current-risk chart'),
   safetyClosure: desktop('safety-closure.webp', 'Closure review register with each report’s final risk rating as a coloured badge and its review status'),
   safetySummary: desktop('safety-summary.webp', 'Summary page listing the management reports for safety reports, activities and the hazard register'),
+  chatList: mobile('messaging-chats.webp', 'Messaging app chat list on a phone, with unread counts and All, Unread and Groups filters'),
+  chatGroup: mobile('messaging-group.webp', 'Group chat on a phone with a pinned message, a video message and replies'),
+  chatDirect: mobile('messaging-dm.webp', 'One-to-one chat on a phone with a file, voice messages, a sticker and an edited message'),
+  chatCall: mobile('messaging-call.webp', 'Group voice call on a phone: who is speaking or muted, with Leave, Unmute and End All buttons'),
   tacticsDesktop: desktop('tactics-desktop.webp', 'Volleyball tactics board on desktop: rotation picker, court with player positions and line-up'),
   tacticsMobile: mobile('tactics-mobile.webp', 'Volleyball tactics board on a phone: score buttons, court and rotation picker'),
 }
@@ -134,9 +138,17 @@ export const projects: Project[] = [
     team: 'Team of 3',
     platforms: 'iOS · Android · Web',
     stack: ['React 19', 'TypeScript', 'Capacitor', 'LiveKit', 'Swift', 'Kotlin'],
-    cover: [],
-    illustration: 'chat',
-    gallery: [],
+    cover: [shots.chatList, shots.chatGroup],
+    gallery: [
+      {
+        shot: shots.chatDirect,
+        caption: 'A one-to-one chat: files, voice messages, stickers and edited messages.',
+      },
+      {
+        shot: shots.chatCall,
+        caption: 'A group voice call, showing who is speaking and who is muted. These screenshots are from the app’s Google Play listing and use demo accounts.',
+      },
+    ],
     built: [
       'Chat screens from the designer’s Figma: polls, pinned messages, forwarding or deleting several messages at once, archived chats and chat folders with tag colours.',
       '1:1 and group voice and video calls: the incoming-call card, call history, and a floating call window when someone leaves the app, on Android as well as iPhone.',

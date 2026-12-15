@@ -1,5 +1,4 @@
 import { Link } from 'react-router'
-import { ChatIllustration } from '../components/ChatIllustration'
 import { PhoneFrame } from '../components/Frames'
 import { ProjectVisual } from '../components/ProjectVisual'
 import { Reveal } from '../components/Reveal'
@@ -27,6 +26,7 @@ function Hero() {
   const typed = useTypewriter(profile.typed)
   const trading = findProject('trading-platform')?.cover.find((s) => s.kind === 'mobile')
   const market = findProject('web3-marketplace')?.cover[0]
+  const chat = findProject('messaging-app')?.cover[0]
 
   return (
     <header className="section overflow-hidden">
@@ -74,11 +74,11 @@ function Hero() {
                 <PhoneFrame shot={trading} eager />
               </div>
             )}
-            <div className="relative z-10 w-[38%]">
-              <PhoneFrame>
-                <ChatIllustration />
-              </PhoneFrame>
-            </div>
+            {chat && (
+              <div className="relative z-10 w-[38%]">
+                <PhoneFrame shot={chat} eager />
+              </div>
+            )}
             {market && (
               <div className="w-[33%] rotate-6 -translate-x-[14%] translate-y-[6%] opacity-90">
                 <PhoneFrame shot={market} eager />

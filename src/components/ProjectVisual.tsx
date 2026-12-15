@@ -1,5 +1,4 @@
 import type { Project } from '../data/types'
-import { ChatIllustration } from './ChatIllustration'
 import { BrowserFrame, PhoneFrame } from './Frames'
 
 type Props = { project: Project; eager?: boolean; size?: 'card' | 'hero' }
@@ -26,19 +25,11 @@ export function ProjectVisual({ project, eager, size = 'card' }: Props) {
   const phoneClass = size === 'hero' ? 'w-[min(42%,240px)]' : 'w-[34%]'
   return (
     <div className="flex items-center justify-center gap-[5%] py-[3%]">
-      {phones.length > 0 ? (
-        phones.map((shot) => (
-          <div key={shot.src} className={phoneClass}>
-            <PhoneFrame shot={shot} eager={eager} />
-          </div>
-        ))
-      ) : (
-        <div className={phoneClass}>
-          <PhoneFrame>
-            <ChatIllustration />
-          </PhoneFrame>
+      {phones.map((shot) => (
+        <div key={shot.src} className={phoneClass}>
+          <PhoneFrame shot={shot} eager={eager} />
         </div>
-      )}
+      ))}
     </div>
   )
 }
