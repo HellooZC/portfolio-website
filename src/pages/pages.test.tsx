@@ -1,6 +1,7 @@
 import { render, screen, within } from '@testing-library/react'
 import { createMemoryRouter, RouterProvider } from 'react-router'
 import { describe, expect, it } from 'vitest'
+import { profile } from '../data/profile'
 import { projects } from '../data/projects'
 import { routes } from '../router'
 
@@ -17,6 +18,15 @@ describe('pages', () => {
         expect.stringContaining(`/work/${p.slug}`),
       )
     }
+  })
+
+  it('home lists every self-taught project, each marked as having no client', () => {
+    renderAt('/')
+    const learning = screen.getByRole('heading', { name: 'Learning on my own' }).closest('section') as HTMLElement
+    for (const item of profile.learning) {
+      expect(within(learning).getByRole('heading', { name: item.title })).toBeTruthy()
+    }
+    expect(within(learning).getAllByText('Self-taught · no client')).toHaveLength(profile.learning.length)
   })
 
   it.each(projects.map((p) => [p.slug, p.title]))('case study %s renders its title', (slug, title) => {

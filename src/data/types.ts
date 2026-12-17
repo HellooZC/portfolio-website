@@ -44,3 +44,13 @@ export type Experience = {
   bullets: string[]
   groups: ExperienceGroup[]
 }
+
+/** A project built to learn something, with no client or brief. */
+export type LearningProject = {
+  title: string
+  period: string
+  /** what the project was for: the skill it was built to learn */
+  goal: string
+  text: string
+  stack: string[]
+}
