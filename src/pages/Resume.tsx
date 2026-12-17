@@ -10,7 +10,7 @@ export function Resume() {
     { label: profile.location },
     { label: profile.phone, href: profile.phoneHref },
     { label: 'helloozc.github.io/portfolio-website', href: profile.site },
-    { label: 'linkedin.com/in/zongchun-ho-797648284', href: profile.linkedin },
+    { label: 'linkedin.com/in/zong-chun-ho-797648284', href: profile.linkedin },
     { label: 'github.com/HellooZC', href: profile.github },
   ]
 

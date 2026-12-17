@@ -6,7 +6,7 @@ export const profile = {
   location: 'Kuching, Sarawak, Malaysia',
   phone: '+60 16 525 0797',
   phoneHref: 'tel:+60165250797',
-  linkedin: 'https://www.linkedin.com/in/zongchun-ho-797648284',
+  linkedin: 'https://www.linkedin.com/in/zong-chun-ho-797648284',
   github: 'https://github.com/HellooZC',
   site: 'https://helloozc.github.io/portfolio-website/',
   resumePdf: `${import.meta.env.BASE_URL}ho-zong-chun-resume.pdf`,
