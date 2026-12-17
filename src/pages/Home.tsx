@@ -15,7 +15,6 @@ export function Home() {
     <>
       <Hero />
       <Work />
-      <Learning />
       <About />
       <ExperienceSection />
       <Skills />
@@ -149,40 +148,11 @@ function Work() {
   )
 }
 
-function Learning() {
-  return (
-    <section id="learning" className="section">
-      <div className="container-page">
-        <SectionHead index="02" label="Learning" title="Learning on my own" path="/learning" />
-        <Reveal>
-          <p className="-mt-2 mb-8 max-w-[60ch] text-[15.5px] text-muted">{profile.learningIntro}</p>
-        </Reveal>
-        <ul className="grid gap-[clamp(16px,1.5vw+8px,24px)] md:grid-cols-2">
-          {profile.learning.map((item, i) => (
-            <li key={item.title}>
-              <Reveal index={i % 2} className="flex h-full flex-col gap-3 rounded-lg border border-hair bg-surface p-[clamp(18px,1.5vw+10px,26px)]">
-                <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2 font-mono text-[11.5px] text-muted">
-                  <span>{item.period}</span>
-                  <span className="rounded-full border border-hair px-2.5 py-0.5 text-cool">Self-taught · no client</span>
-                </div>
-                <h3 className="text-lg leading-snug font-bold">{item.title}</h3>
-                <p className="text-sm text-accent-ink">Learning: {item.goal}</p>
-                <p className="flex-1 text-[14.5px] text-muted">{item.text}</p>
-                <Stack items={item.stack} label={`${item.title} stack`} />
-              </Reveal>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </section>
-  )
-}
-
 function About() {
   return (
     <section id="about" className="section">
       <div className="container-page">
-        <SectionHead index="03" label="About" title="From Figma to the real device" path="/about" />
+        <SectionHead index="02" label="About" title="From Figma to the real device" path="/about" />
         <div className="grid gap-10 md:grid-cols-[1.3fr_1fr]">
           <Reveal className="space-y-4 text-[15.5px] text-muted">
             {profile.about.map((p) => (
@@ -211,7 +181,7 @@ function ExperienceSection() {
   return (
     <section id="experience" className="section">
       <div className="container-page">
-        <SectionHead index="04" label="Experience" title="Where I’ve worked" path="/experience" />
+        <SectionHead index="03" label="Experience" title="Where I’ve worked" path="/experience" />
         <ol>
           {profile.experience.map((job, i) => (
             <li key={job.org + job.period}>
@@ -240,7 +210,7 @@ function Skills() {
   return (
     <section id="skills" className="section">
       <div className="container-page">
-        <SectionHead index="05" label="Skills" title="What I work with" path="/skills" />
+        <SectionHead index="04" label="Skills" title="What I work with" path="/skills" />
         <div className="grid gap-8 md:grid-cols-3">
           {profile.skills.map((group, i) => (
             <Reveal key={group.group} index={i}>

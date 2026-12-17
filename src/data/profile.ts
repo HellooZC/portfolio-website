@@ -1,4 +1,4 @@
-import type { Experience, LearningProject } from './types'
+import type { Experience } from './types'
 
 export const profile = {
   name: 'Ho Zong Chun',
@@ -170,25 +170,6 @@ export const profile = {
       groups: [],
     },
   ] satisfies Experience[],
-
-  learningIntro:
-    'Projects I build on my own time to learn something new. There is no client or brief behind them; each one is built to work end to end.',
-  learning: [
-    {
-      title: 'AI agent chat',
-      period: 'Dec 2026',
-      goal: 'Streaming AI answers, and keeping them alive on a bad connection',
-      text: 'A chat frontend for a personal AI agent, on an existing API. Answers stream in over SSE with a live view of the agent’s reasoning and tool calls, a stop button, and Markdown replies rendered without raw HTML. When the connection drops or iOS kills a background tab, the answer reattaches and replays without repeating text.',
-      stack: ['React 19', 'TypeScript', 'SSE', 'react-markdown'],
-    },
-    {
-      title: 'Lorry fleet management',
-      period: 'May – Jun 2026',
-      goal: 'Designing a REST API and its data model',
-      text: 'A REST API for a lorry fleet: lorries, drivers, regions and sites, projects, tickets with attachments, maintenance and spare parts, behind token sign-in and roles. Admin pages for the dashboard, roles and users sit on top.',
-      stack: ['Laravel 13', 'PHP 8.3', 'Sanctum', 'MySQL'],
-    },
-  ] satisfies LearningProject[],
 
   sideProjects: [
     {
