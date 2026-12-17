@@ -70,7 +70,7 @@ export function Resume() {
             </Part>
 
             <Part title="Experience">
-              <div className="space-y-4">
+              <div className="space-y-4 print:space-y-3">
                 {profile.experience.map((job) => (
                   <div key={job.org + job.period}>
                     <div className="flex break-after-avoid flex-wrap items-baseline justify-between gap-x-4">
@@ -132,7 +132,7 @@ export function Resume() {
 
 function Part({ title, children }: { title: string; children: ReactNode }) {
   return (
-    <section className="mt-5">
+    <section className="mt-5 print:mt-4">
       <h3 className="mb-2 break-after-avoid font-mono text-[11.5px] font-bold tracking-[0.14em] text-[#965616] uppercase">{title}</h3>
       {children}
     </section>

@@ -14,11 +14,11 @@ export const profile = {
   lede: 'Frontend developer working mostly in React and TypeScript. I turn Figma designs into interfaces that hold up on real devices: older phones, weak connections and many languages.',
 
   summary:
-    'Frontend developer with 2+ years of experience building web and mobile interfaces, mostly in React and TypeScript. At Core System Technologies, I own the Safety and Audit modules of an aviation training & compliance platform used by four aviation companies, and work on its training and staff portal modules. Alongside that, I build the frontend of a real-time messaging app, a trading platform and a Web3 marketplace with a small product team, turning Figma designs into interfaces that hold up on older phones, weak connections and in many languages.',
+    'Frontend developer with 2+ years of experience building web and mobile interfaces, mostly in React and TypeScript. At Core System Technologies, I own the Safety and Audit modules of an aviation training & compliance platform used by four aviation companies, and work on its training and staff portal modules. Alongside that, I work part-time with a small product team on a real-time messaging app, a trading platform, a Web3 marketplace and an AI agent platform, turning Figma designs into interfaces that hold up on older phones, weak connections and in many languages.',
 
   about: [
     'At Core System Technologies, I work on an aviation training & compliance platform used by four aviation companies. I own the Safety and Audit modules, from safety reports and risk ratings to audit schedules and corrective actions, and work on the training and staff portal modules.',
-    'Alongside that, I work with a small product team on a real-time messaging app, a trading platform and a Web3 marketplace, mostly with React and TypeScript.',
+    'Alongside that, I work part-time with a small product team on a real-time messaging app, a trading platform, a Web3 marketplace and an AI agent platform, mostly with React and TypeScript.',
     'I hold a Bachelor of Computer Science (Software Engineering) from Swinburne University of Technology, where I also captained the volleyball team for three years.',
   ],
 
@@ -62,16 +62,16 @@ export const profile = {
     {
       role: 'Frontend Developer',
       org: 'Software company (name withheld)',
-      period: 'Sep 2026 – Present',
+      period: 'Sep 2026 – Present · Part-time',
       summary:
-        'Frontend for three products: a real-time messaging app for iOS, Android and web, a trading platform and a Web3 marketplace.',
+        'Frontend for four products: a real-time messaging app for iOS, Android and web, a trading platform, a Web3 marketplace and an AI agent platform, where I also test the frontend and backend end to end.',
       bullets: [],
       groups: [
         {
           title: 'Real-time messaging app',
           stack: 'React 19, TypeScript, Capacitor, LiveKit',
           bullets: [
-            'Built chat, group and call screens from Figma for iOS, Android and web from one codebase, in a team of three.',
+            'Built chat, group and call screens from Figma for iOS, Android and web (one codebase, team of three).',
             'Built 1:1 and group call UI, including screen sharing with pinch-to-zoom and floating call windows, with native work in Swift and Kotlin.',
             'Measured screen sharing on throttled connections and tuned it from 1–6 to 13–15 frames a second on a 1 Mbps uplink. Added 100+ test files.',
             'Set up the iOS app in the Apple Developer account: app IDs and capabilities, a ReplayKit extension for sharing the whole screen, push notifications and TestFlight builds.',
@@ -81,7 +81,7 @@ export const profile = {
           title: 'Trading platform',
           stack: 'JavaScript, HTML, CSS',
           bullets: [
-            'Built responsive desktop and mobile interfaces from Figma, switching layout by screen width on the same URL.',
+            'Built desktop and mobile layouts from Figma that switch by screen width on one URL.',
             'Connected market, trading and position pages to live data, and added WalletConnect sign-in.',
             'Localised the interface into 11 languages and fixed layouts for longer translated text.',
           ],
@@ -93,6 +93,14 @@ export const profile = {
             'Fixed a white screen on older Android and iOS WebViews with new build targets, a polyfill and a fallback stylesheet, tested in real Chromium 83 and 105.',
             'Reduced loading work by deferring off-screen video, preloading tabs and loading only the active language.',
             'Built the redesigned home and onboarding screens from Figma.',
+          ],
+        },
+        {
+          title: 'AI agent platform: web client and testing',
+          stack: 'React 19, TypeScript, Server-Sent Events',
+          bullets: [
+            'Built the web client used to test the backend: streamed replies with a live reasoning and tool view, Markdown, file upload and download, and recovery after a dropped connection.',
+            'Tested frontend and backend end to end on production (6 file formats, preview limits, benchmarks, an LLM switch); reported leaked server paths and duplicate files, and re-tested the fixes.',
           ],
         },
       ],
@@ -128,7 +136,7 @@ export const profile = {
           stack: 'Laravel Blade, Bootstrap, jQuery',
           bullets: [
             'Fixed an e-learning course that looped on one page at its root cause: double-submitted uploads and navigation by a stale position number.',
-            'Built certificates, reports and role-based access for training, and sign-off steps for competency assessments.',
+            'Built certificates, reports, role-based access and competency sign-offs for training.',
             'Created the style guide and clickable prototype for a redesign of the learning management system.',
           ],
         },
@@ -156,7 +164,7 @@ export const profile = {
       period: 'Aug 2024 – Present',
       summary: 'Laravel websites, ASP.NET backends and Flutter Android apps for independent clients, including login, user roles and dashboards.',
       bullets: [
-        'Built Laravel websites with responsive layouts for desktop and mobile, including login, user roles and dashboards.',
+        'Built responsive Laravel websites with login, user roles and dashboards.',
         'Built ASP.NET web applications and Flutter Android apps for independent clients.',
       ],
       groups: [],
@@ -190,7 +198,7 @@ export const profile = {
   ],
 
   activities: [
-    'Captain, Swinburne volleyball team (2021 – 2024): planned training, recruited a coach and secured sponsorship for away tournaments.',
+    'Captain, Swinburne volleyball team (2021 – 2024): ran training, recruited a coach and secured sponsors.',
     'Vice President, Swinburne Volleyball Club (2024): built the committee and helped organise events.',
     'Represented Sarawak in state volleyball teams (U16, U19).',
   ],
